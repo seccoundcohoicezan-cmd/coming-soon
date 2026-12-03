@@ -14,3 +14,11 @@ python3 -m http.server 8080
 Aset:
 - `bus-*.webp` + `tangan-*.webp`: maskot bus dipisah jadi badan dan tangan (tangan dianimasikan melambai), latar transparan.
 - `jalan-bali-*.webp`: latar jalan Bali, garis jalan dianimasikan agar bus terasa berjalan.
+
+## Redirect
+
+Sejak 2026-12-03 seluruh situs diarahkan ke **https://ycs.topstar.id/**:
+- `vercel.json`: redirect server-side 307 (sementara) untuk semua path.
+- `index.html`: cadangan meta refresh + JS bila dibuka di hosting lain.
+
+Untuk mematikan redirect, hapus `vercel.json` dan tiga baris redirect di bagian atas `<head>` `index.html`.
